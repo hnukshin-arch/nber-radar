@@ -9463,5 +9463,429 @@
   },
   "title": "How Does Capital Flow To Poor Countries? Evidence from Venture Capital and Private Equity",
   "url": "https://www.nber.org/papers/w36036"
+ },
+ "w36040": {
+  "abstract": "This article documents the integration of the American capital market with the first long-run, geolocated, firm-level record of the asset holdings of large institutional investors: over 100,000 holdings of life insurers, 1870–1940. Between 1880 and 1890 the mean distance of insurers’ bonds from home more than doubled and their home-state share fell from over half to under a quarter. The shift occurred within firms, across bond classes and charters. Mortgage lending was national wherever state law permitted it. Integration was largely complete by 1890.",
+  "added": "2026-11-24",
+  "authors": "Pawel Janas",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-11-24",
+  "field": "Household Debt",
+  "hits": {
+   "Household Debt": [
+    "mortgage"
+   ]
+  },
+  "id": "w36040",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36040/w36040.pdf",
+  "related": [
+   {
+    "authors": "Justiniano, Primiceri, Tambalotti",
+    "cited": 94,
+    "key": "https://openalex.org/W2752318970",
+    "title": "The Mortgage Rate Conundrum",
+    "url": "https://doi.org/10.1086/717043",
+    "venue": "Journal of Political Economy",
+    "year": 2017
+   },
+   {
+    "authors": "Hanson",
+    "cited": 101,
+    "key": "https://openalex.org/W4229718325",
+    "title": "Mortgage convexity",
+    "url": "https://doi.org/10.1016/j.jfineco.2014.05.002",
+    "venue": "Journal of Financial Economics",
+    "year": 2014
+   },
+   {
+    "authors": "Schultz, Song",
+    "cited": 35,
+    "key": "https://openalex.org/W2922922868",
+    "title": "Introducing Transparency to the Mortgage Backed Security Market: Winners and Losers",
+    "url": "https://doi.org/10.1016/j.jfineco.2019.01.007",
+    "venue": "Journal of Financial Economics",
+    "year": 2017
+   },
+   {
+    "authors": "Mills, Molloy, Zarutskie",
+    "cited": 157,
+    "key": "https://openalex.org/W3021127618",
+    "title": "Large‐Scale Buy‐to‐Rent Investors in the Single‐Family Housing Market: The Emergence of a New Asset Class",
+    "url": "https://doi.org/10.1111/1540-6229.12189",
+    "venue": "Real Estate Economics",
+    "year": 2017
+   },
+   {
+    "authors": "Malkhozov et al.",
+    "cited": 87,
+    "key": "https://openalex.org/W2788760478",
+    "title": "Mortgage Risk and the Yield Curve",
+    "url": "https://doi.org/10.1093/rfs/hhw003",
+    "venue": "Review of Financial Studies",
+    "year": 2016
+   }
+  ],
+  "related_kind": "search",
+  "score": 1,
+  "scores": {
+   "Household Debt": 1
+  },
+  "title": "The Emergence of a National Capital Market,1870–1940",
+  "url": "https://www.nber.org/papers/w36040"
+ },
+ "w36041": {
+  "abstract": "Does treating addiction improve economic circumstances as well as health? Using two decades of Veterans Health Administration records on over 140,000 patients with opioid use disorder and consumer credit data, we exploit staggered facility-level buprenorphine adoption and quasi-random emergency physician assignment. A five-percentage-point increase in the share of clinicians with buprenorphine prescribing experience doubles overdose survivors’ long-term medication use and reduces two-year mortality by an estimated 3.7 percentage points. Instrumenting receipt yields a 22 percent credit score gain. At $300,000 per statistical life-year, estimated survival benefits alone exceed added medical costs within three years",
+  "added": "2026-11-24",
+  "authors": "Sarah Eichmeyer, Aljoscha Janssen, Jonathan Zhang",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-11-24",
+  "field": "Household Debt",
+  "hits": {
+   "Household Debt": [
+    "consumer credit"
+   ]
+  },
+  "id": "w36041",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36041/w36041.pdf",
+  "related": [
+   {
+    "authors": "Thaler",
+    "cited": 440,
+    "key": "https://openalex.org/W2786022849",
+    "title": "From Cashews to Nudges: The Evolution of Behavioral Economics",
+    "url": "https://doi.org/10.1257/aer.108.6.1265",
+    "venue": "American Economic Review",
+    "year": 2018
+   },
+   {
+    "authors": "Disney, Gathergood",
+    "cited": 587,
+    "key": "https://openalex.org/W1985117677",
+    "title": "Financial literacy and consumer credit portfolios",
+    "url": "https://doi.org/10.1016/j.jbankfin.2013.01.013",
+    "venue": "Journal of Banking & Finance",
+    "year": 2013
+   },
+   {
+    "authors": "Akey, Heimer, Lewellen",
+    "cited": 83,
+    "key": "https://openalex.org/W2765146681",
+    "title": "Politicizing consumer credit",
+    "url": "https://doi.org/10.1016/j.jfineco.2020.07.017",
+    "venue": "Journal of Financial Economics",
+    "year": 2020
+   },
+   {
+    "authors": "Musto, Souleles",
+    "cited": 80,
+    "key": "https://openalex.org/W3123464949",
+    "title": "A portfolio view of consumer credit",
+    "url": "https://doi.org/10.1016/j.jmoneco.2005.10.009",
+    "venue": "Journal of Monetary Economics",
+    "year": 2006
+   },
+   {
+    "authors": "Khandani, Kim, Lo",
+    "cited": 1401,
+    "key": "https://openalex.org/W3121588992",
+    "title": "Consumer credit-risk models via machine-learning algorithms",
+    "url": "https://doi.org/10.1016/j.jbankfin.2010.06.001",
+    "venue": "Journal of Banking & Finance",
+    "year": 2010
+   }
+  ],
+  "related_kind": "search",
+  "score": 1,
+  "scores": {
+   "Household Debt": 1
+  },
+  "title": "Does Treating Addiction Rebuild Lives? Evidence from Buprenorphine",
+  "url": "https://www.nber.org/papers/w36041"
+ },
+ "w36051": {
+  "abstract": "Growing climate risk threatens long-lived, fixed physical assets like real estate. To navigate this risk, homeowners and prospective buyers rely on market signals, including property values and insurance costs. The effectiveness of these market signals depends on whether standard economic assumptions hold. In this review, we assess whether housing and insurance markets accurately reflect climate risk, and whether market participants receive and respond to those signals. A rapidly growing literature documents substantial frictions in each part of the chain from climate risk to prices, with downstream consequences for adaptation and recovery. We conclude that these frictions call into question whether the price signals provided by real estate and insurance markets are likely to steer households into outcomes that are resilient to growing climate risk.",
+  "added": "2026-11-24",
+  "authors": "Benjamin L. Collier, Benjamin J. Keys, Philip Mulder",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-11-24",
+  "field": "Housing Market",
+  "hits": {
+   "Housing Market": [
+    "homeowners",
+    "housing",
+    "property values",
+    "real estate"
+   ]
+  },
+  "id": "w36051",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36051/w36051.pdf",
+  "related": [
+   {
+    "authors": "Contat et al.",
+    "cited": 92,
+    "key": "https://openalex.org/W4394806899",
+    "title": "When climate meets real estate: A survey of the literature",
+    "url": "https://doi.org/10.1111/1540-6229.12489",
+    "venue": "Real Estate Economics",
+    "year": 2024
+   },
+   {
+    "authors": "Case",
+    "cited": 197,
+    "key": "https://openalex.org/W1514968797",
+    "title": "Real Estate and the Macroeconomy",
+    "url": "https://doi.org/10.1353/eca.2000.0011",
+    "venue": "Brookings Papers on Economic Activity",
+    "year": 2000
+   },
+   {
+    "authors": "Eichholtz et al.",
+    "cited": 99,
+    "key": "https://openalex.org/W3154208580",
+    "title": "The Total Return and Risk to Residential Real Estate",
+    "url": "https://doi.org/10.1093/rfs/hhab042",
+    "venue": "Review of Financial Studies",
+    "year": 2020
+   },
+   {
+    "authors": "Goetzmann, Spaenjers, Nieuwerburgh",
+    "cited": 46,
+    "key": "https://openalex.org/W4206372984",
+    "title": "Real and Private-Value Assets",
+    "url": "https://doi.org/10.1093/rfs/hhab035",
+    "venue": "Review of Financial Studies",
+    "year": 2021
+   },
+   {
+    "authors": "Gete, Tsouderou, Wächter",
+    "cited": 42,
+    "key": "https://openalex.org/W4392772539",
+    "title": "Climate risk in mortgage markets: Evidence from Hurricanes Harvey and Irma",
+    "url": "https://doi.org/10.1111/1540-6229.12477",
+    "venue": "Real Estate Economics",
+    "year": 2024
+   }
+  ],
+  "related_kind": "search",
+  "score": 7,
+  "scores": {
+   "Housing Market": 7
+  },
+  "title": "Climate Risk, Real Estate, and Property Insurance",
+  "url": "https://www.nber.org/papers/w36051"
+ },
+ "w36052": {
+  "abstract": "Uncovered interest parity (UIP) tends to hold at long horizons for advanced-economy currencies. Whether it holds in emerging markets remains a more open question. We show it does not, and that sovereign credit risk can explain the failure. Using monthly zero-coupon local-currency yield curves for all emerging market currencies for which they are available from 2000 to 2025, we find that the slope of long-horizon UIP regressions is well below one at the five-year maturity for emerging market currencies, while unity cannot be rejected for G10 currencies. However, when we augment these regressions with sovereign CDS spreads, this slope rises to values statistically indistinguishable from one for floating emerging market currencies. The correction works best for currencies whose credit risk is most variable. A no-arbitrage asset pricing framework guides the specification of the regressions and the interpretation of the results.",
+  "added": "2026-11-24",
+  "authors": "Alessandro Rebucci, Sinem Yagmur Toraman, Giorgio Valente, Nicolò Capirone",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-11-24",
+  "field": "External Debt",
+  "hits": {
+   "External Debt": [
+    "emerging markets"
+   ]
+  },
+  "id": "w36052",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36052/w36052.pdf",
+  "related": [
+   {
+    "authors": "Francis, Hasan, Hunter",
+    "cited": 66,
+    "key": "https://openalex.org/W2120855594",
+    "title": "Emerging market liberalization and the impact on uncovered interest rate parity",
+    "url": "https://doi.org/10.1016/s0261-5606(02)00029-3",
+    "venue": "Journal of International Money and Finance",
+    "year": 2002
+   },
+   {
+    "authors": "Ferreira, León‐Ledesma",
+    "cited": 135,
+    "key": "https://openalex.org/W2744778614",
+    "title": "Does the real interest parity hypothesis hold? Evidence for developed and emerging markets",
+    "url": "https://doi.org/10.1016/j.jimonfin.2006.11.003",
+    "venue": "Journal of International Money and Finance",
+    "year": 2007
+   },
+   {
+    "authors": "Engel et al.",
+    "cited": 53,
+    "key": "https://openalex.org/W3153269647",
+    "title": "A reconsideration of the failure of uncovered interest parity for the U.S. dollar",
+    "url": "https://doi.org/10.1016/j.jinteco.2022.103602",
+    "venue": "Journal of International Economics",
+    "year": 2022
+   },
+   {
+    "authors": "Galí",
+    "cited": 31,
+    "key": "https://openalex.org/W3128914791",
+    "title": "Uncovered Interest Parity, Forward Guidance and the Exchange Rate",
+    "url": "https://doi.org/10.1111/jmcb.12759",
+    "venue": "Journal of money credit and banking",
+    "year": 2020
+   },
+   {
+    "authors": "Taylor, Taylor",
+    "cited": 1343,
+    "key": "https://openalex.org/W2132507817",
+    "title": "The Purchasing Power Parity Debate",
+    "url": "https://doi.org/10.1257/0895330042632744",
+    "venue": "The Journal of Economic Perspectives",
+    "year": 2004
+   }
+  ],
+  "related_kind": "search",
+  "score": 4,
+  "scores": {
+   "External Debt": 4
+  },
+  "title": "Long-run Uncovered Interest Parity in Emerging Markets",
+  "url": "https://www.nber.org/papers/w36052"
+ },
+ "w36055": {
+  "abstract": "Democrats and Republicans express some sharply different views about tax policy, but whether these ideological divisions translate into partisan differences in taxpayer behavior is far less clear. We study this question in the context of a common form of tax avoidance: property tax appeals. In a survey, we find that Americans, on average, believe Republican homeowners are more likely to appeal their property taxes than Democratic homeowners with similarly valued homes. Yet linking administrative property tax records from Dallas County with voting records reveals that this stereotype is not borne out in practice: the partisan gap in appeals is small, both in absolute terms (0.29 percentage points) and relative to several demographic gaps in appeals we use as benchmarks. Similar appeal rates could nonetheless conceal differences in motives. Using quasi-experimental and field experimental evidence, we find that Democrats and Republicans appeal for broadly similar reasons. In sum, despite differing tax policy preferences and public perceptions about their behavior, Democrats and Republicans are strikingly similar in both their propensity to appeal their property taxes and their underlying motives.",
+  "added": "2026-11-24",
+  "authors": "Brad C. Nathan, Ricardo Perez-Truglia, Alejandro Zentner",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-11-24",
+  "field": "Housing Market",
+  "hits": {
+   "Housing Market": [
+    "homeowners",
+    "property tax"
+   ]
+  },
+  "id": "w36055",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36055/w36055.pdf",
+  "related": [
+   {
+    "authors": "Rhode, Strumpf",
+    "cited": 293,
+    "key": "https://openalex.org/W2095414187",
+    "title": "Assessing the Importance of Tiebout Sorting: Local Heterogeneity from 1850 to 1990",
+    "url": "https://doi.org/10.1257/000282803322655482",
+    "venue": "American Economic Review",
+    "year": 2003
+   },
+   {
+    "authors": "Swagel",
+    "cited": 170,
+    "key": "https://openalex.org/W1518952775",
+    "title": "The Financial Crisis: An Inside View",
+    "url": "https://doi.org/10.1353/eca.0.0044",
+    "venue": "Brookings Papers on Economic Activity",
+    "year": 2009
+   },
+   {
+    "authors": "Shan",
+    "cited": 109,
+    "key": "https://openalex.org/W2060309371",
+    "title": "Property taxes and elderly mobility",
+    "url": "https://doi.org/10.1016/j.jue.2009.08.004",
+    "venue": "Journal of Urban Economics",
+    "year": 2009
+   },
+   {
+    "authors": "Poterba, Sinai",
+    "cited": 285,
+    "key": "https://openalex.org/W2140844341",
+    "title": "Tax Expenditures for Owner-Occupied Housing: Deductions for Property Taxes and Mortgage Interest and the Exclusion of Imputed Rental Income",
+    "url": "https://doi.org/10.1257/aer.98.2.84",
+    "venue": "American Economic Review",
+    "year": 2008
+   },
+   {
+    "authors": "Gindelsky et al.",
+    "cited": 31,
+    "key": "https://openalex.org/W4379390589",
+    "title": "When do property taxes matter? Tax salience and heterogeneous policy effects",
+    "url": "https://doi.org/10.1016/j.jhe.2023.101951",
+    "venue": "Journal of Housing Economics",
+    "year": 2023
+   }
+  ],
+  "related_kind": "search",
+  "score": 5,
+  "scores": {
+   "Housing Market": 5
+  },
+  "title": "Are Republicans and Democrats Different Taxpayers? Evidence From Property Tax Appeals",
+  "url": "https://www.nber.org/papers/w36055"
+ },
+ "w36056": {
+  "abstract": "The United States and China have each built the capacity to inflict serious economic damage on each other. This paper argues that the resulting mutual vulnerability now constrains both sides and prevents further economic decoupling. The paper maps this contest across two stacks: the real economy stack of computing, semiconductors and rare earths, and the financial stack of dollar dominance and digital finance. On the real side, an analysis of global earnings call reports, run through large language models, suggests that this mutual vulnerability was already shaping the global corporate narrative in 2025. On the financial side, the paper argues that digital finance could tip this balance either way. Portable U.S. dollar-denominated digital assets could deepen U.S. dollar dominance and erode China's capital controls, tilting the balance toward Washington and inviting more fragmentation. A drift of transactions onto offshore rails like Tether could do the opposite, eroding Washington’s enforcement power behind sanctions and, counterintuitively, restraining it. Both the U.S. and China, meanwhile, run internally inconsistent policies. The U.S. is closing its door to trade while keeping an open financial account, and China is doing the reverse. These configurations are ultimately unsustainable and could undermine the arsenals that sustain the equilibrium.",
+  "added": "2026-11-24",
+  "authors": "Fabio Natalucci, Alessandro Rebucci",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-11-24",
+  "field": "External Debt",
+  "hits": {
+   "External Debt": [
+    "capital controls"
+   ]
+  },
+  "id": "w36056",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36056/w36056.pdf",
+  "related": [
+   {
+    "authors": "Bertaut et al.",
+    "cited": 79,
+    "key": "https://openalex.org/W1483676965",
+    "title": "ABS inflows to the United States and the global financial crisis",
+    "url": "https://doi.org/10.1016/j.jinteco.2012.04.001",
+    "venue": "Journal of International Economics",
+    "year": 2012
+   },
+   {
+    "authors": "Edwards",
+    "cited": 631,
+    "key": "https://openalex.org/W1968559748",
+    "title": "How Effective are Capital Controls?",
+    "url": "https://doi.org/10.1257/jep.13.4.65",
+    "venue": "The Journal of Economic Perspectives",
+    "year": 1999
+   },
+   {
+    "authors": "Fernández, Rebucci, Uribe",
+    "cited": 154,
+    "key": "https://openalex.org/W1023961345",
+    "title": "Are capital controls countercyclical?",
+    "url": "https://doi.org/10.1016/j.jmoneco.2015.07.001",
+    "venue": "Journal of Monetary Economics",
+    "year": 2015
+   },
+   {
+    "authors": "Fernández et al.",
+    "cited": 667,
+    "key": "https://openalex.org/W3124369433",
+    "title": "Capital Control Measures: A New Dataset",
+    "url": "https://doi.org/10.1057/imfer.2016.11",
+    "venue": "IMF Economic Review",
+    "year": 2016
+   },
+   {
+    "authors": "Johnson, Mitton",
+    "cited": 1858,
+    "key": "https://openalex.org/W3122513589",
+    "title": "Cronyism and capital controls: evidence from Malaysia",
+    "url": "https://doi.org/10.1016/s0304-405x(02)00255-6",
+    "venue": "Journal of Financial Economics",
+    "year": 2002
+   }
+  ],
+  "related_kind": "search",
+  "score": 1,
+  "scores": {
+   "External Debt": 1
+  },
+  "title": "Chips & Tokens at the Fault Lines: Two Stacks in One Fragmenting World",
+  "url": "https://www.nber.org/papers/w36056"
  }
 }
