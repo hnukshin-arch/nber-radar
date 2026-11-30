@@ -9887,5 +9887,215 @@
   },
   "title": "Chips & Tokens at the Fault Lines: Two Stacks in One Fragmenting World",
   "url": "https://www.nber.org/papers/w36056"
+ },
+ "w36061": {
+  "abstract": "Advanced economies are reshaped by transitions from old to new technological paradigms. These transitions rely on complementary innovations that spread new technologies across industries. What happens when a financial crisis disrupts investment in these innovations? Using a Schumpeterian endogenous growth model with financial frictions, we show that investment in new technologies is more sensitive to tighter financial conditions than investment in mature technologies. The key mechanism is path dependence: firms build expertise in the technologies they previously developed, leading young firms to self-select into emerging technologies. As young firms are more financially constrained, shocks to financing disproportionately depress innovation in new technologies. We validate this mechanism using causal evidence on green patenting by German firms around the Global Financial Crisis. The aggregate fraction of patenting in carbon reducing technologies stagnated after the crisis. Quantifying our model using the causal estimates from the micro data implies that the slowdown of the sorting of young firms into new technologies accounts for about a fifth of the macro trends in such green innovation.",
+  "added": "2026-12-01",
+  "authors": "Philippe Aghion, Antonin Bergeaud, Maarten De Ridder, John Van Reenen",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-12-01",
+  "field": "Corporate / Commercial Debt",
+  "hits": {
+   "Corporate / Commercial Debt": [
+    "financial frictions"
+   ]
+  },
+  "id": "w36061",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36061/w36061.pdf",
+  "related": [
+   {
+    "authors": "Pratap, Urrutia",
+    "cited": 60,
+    "key": "https://openalex.org/W2168124200",
+    "title": "Financial frictions and total factor productivity: Accounting for the real effects of financial crises",
+    "url": "https://doi.org/10.1016/j.red.2011.09.003",
+    "venue": "Review of Economic Dynamics",
+    "year": 2011
+   },
+   {
+    "authors": "Benigno, Fornaro, Wolf",
+    "cited": 93,
+    "key": "https://openalex.org/W2100238372",
+    "title": "Reserve accumulation, growth and financial crises",
+    "url": "https://doi.org/10.1016/j.jinteco.2022.103660",
+    "venue": "Journal of International Economics",
+    "year": 2022
+   },
+   {
+    "authors": "Berger, Demsetz, Strahan",
+    "cited": 1717,
+    "key": "https://openalex.org/W2133864799",
+    "title": "The consolidation of the financial services industry: Causes, consequences, and implications for the future",
+    "url": "https://doi.org/10.1016/s0378-4266(98)00125-3",
+    "venue": "Journal of Banking & Finance",
+    "year": 1999
+   },
+   {
+    "authors": "Wojnilower, Friedman, Modigliani",
+    "cited": 296,
+    "key": "https://openalex.org/W2007979587",
+    "title": "The Central Role of Credit Crunches in Recent Financial History",
+    "url": "https://doi.org/10.2307/2534325",
+    "venue": "Brookings Papers on Economic Activity",
+    "year": 1980
+   },
+   {
+    "authors": "Alberola, Benigno",
+    "cited": 40,
+    "key": "https://openalex.org/W3121788326",
+    "title": "Revisiting the commodity curse: A financial perspective",
+    "url": "https://doi.org/10.1016/j.jinteco.2017.02.001",
+    "venue": "Journal of International Economics",
+    "year": 2017
+   }
+  ],
+  "related_kind": "search",
+  "score": 1,
+  "scores": {
+   "Corporate / Commercial Debt": 1
+  },
+  "title": "Lost in Transition: Financial Barriers to New Technologies",
+  "url": "https://www.nber.org/papers/w36061"
+ },
+ "w36075": {
+  "abstract": "Young adults today are much less likely to be married or have children as compared to similarly aged adults in previous decades. To shed light on these trends, we conducted a survey designed to elicit views toward marriage, children, and life priorities of nearly 8,000 adults in the United States. Survey responses reveal that among never-married adults ages 25 to 34 without children, most view marriage favorably and would like to get married, but few respondents feel a sense of urgency about doing so. A smaller share of respondents is interested in having children, and the desire to have children is highly predictive of both interest in and urgency toward marriage. Attitudes toward marriage and children are generally similar for men and women, and for those with and without college degrees, but self-identified religious respondents and political conservatives are substantially more interested in both children and marriage than those identifying as non-religious or politically liberal. There is also survey evidence consistent with a meaningful role for matching frictions in the marriage market in that there is a widespread view that dating today is exhausting and limited. To gain insight into the priorities of young adults, we conducted a randomized vignette factorial survey experiment. The results reveal that among never-married adults ages 25 to 34 without children, a fulfilling relationship, a fulfilling career, ample finances, and homeownership are all viewed as contributing much more positively to life satisfaction than children. In fact, without a fulfilling relationship, children are considered to contribute negatively to life satisfaction. These patterns are observed for both men and women with and without college degrees. Among ever-married adults with children, the vignette exercise reveals that children contribute positively to life satisfaction, which could be consistent with either ex ante or ex post differences in life priorities.",
+  "added": "2026-12-01",
+  "authors": "Melissa Schettini Kearney, Riley Wilson, Alden Q. Barson",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-12-01",
+  "field": "Housing Market",
+  "hits": {
+   "Housing Market": [
+    "homeownership"
+   ]
+  },
+  "id": "w36075",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36075/w36075.pdf",
+  "related": [
+   {
+    "authors": "Holupka, Newman",
+    "cited": 76,
+    "key": "https://openalex.org/W2154651544",
+    "title": "The Effects of Homeownership on Children's Outcomes: Real Effects or Self‐Selection?",
+    "url": "https://doi.org/10.1111/j.1540-6229.2012.00330.x",
+    "venue": "Real Estate Economics",
+    "year": 2012
+   },
+   {
+    "authors": "Bleemer et al.",
+    "cited": 68,
+    "key": "https://openalex.org/W2735179271",
+    "title": "Echoes of rising tuition in students’ borrowing, educational attainment, and homeownership in post-recession America",
+    "url": "https://doi.org/10.1016/j.jue.2020.103298",
+    "venue": "Journal of Urban Economics",
+    "year": 2021
+   },
+   {
+    "authors": "Adda, Pinotti, Tura",
+    "cited": 41,
+    "key": "https://openalex.org/W3013764107",
+    "title": "There’s More to Marriage Than Love: The Effect of Legal Status and Cultural Distance on Intermarriages and Separations",
+    "url": "https://doi.org/10.1086/734093",
+    "venue": "Journal of Political Economy",
+    "year": 2024
+   },
+   {
+    "authors": "Deng, Gao",
+    "cited": 135,
+    "key": "https://openalex.org/W3123322464",
+    "title": "Nonmonetary Benefits, Quality of Life, and Executive Compensation",
+    "url": "https://doi.org/10.1017/s0022109013000033",
+    "venue": "Journal of Financial and Quantitative Analysis",
+    "year": 2011
+   },
+   {
+    "authors": "Campbell",
+    "cited": 3343,
+    "key": "https://openalex.org/W4211239526",
+    "title": "Household Finance",
+    "url": "https://doi.org/10.1111/j.1540-6261.2006.00883.x",
+    "venue": "The Journal of Finance",
+    "year": 2006
+   }
+  ],
+  "related_kind": "search",
+  "score": 1,
+  "scores": {
+   "Housing Market": 1
+  },
+  "title": "Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States",
+  "url": "https://www.nber.org/papers/w36075"
+ },
+ "w36078": {
+  "abstract": "Developing regulations and informing individuals on how machine learning algorithms make decisions requires a transparent metric that provides interpretable information. We propose prediction weights that measure the contribution of each observation’s outcome variable in the underlying training dataset when generating a prediction. We derive prediction weight formulas for popular econometric methods and machine learning strategies. Using data from both the film industry and housing markets, we demonstrate how prediction weights can be communicated without providing the underlying technical details of complex machine learning algorithms. Prediction weights provide an interpretable understanding of how algorithms extract information from data and can assist in determining their credibility.",
+  "added": "2026-12-01",
+  "authors": "Weili Ding, Steven F. Lehrer, Tian Xie",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-12-01",
+  "field": "Housing Market",
+  "hits": {
+   "Housing Market": [
+    "housing"
+   ]
+  },
+  "id": "w36078",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36078/w36078.pdf",
+  "related": [
+   {
+    "authors": "Kirilenko, Lo",
+    "cited": 318,
+    "key": "https://openalex.org/W3125251380",
+    "title": "Moore's Law versus Murphy's Law: Algorithmic Trading and Its Discontents",
+    "url": "https://doi.org/10.1257/jep.27.2.51",
+    "venue": "The Journal of Economic Perspectives",
+    "year": 2013
+   },
+   {
+    "authors": "Peukert, Sen, Claussen",
+    "cited": 66,
+    "key": "https://openalex.org/W4387705246",
+    "title": "The Editor and the Algorithm: Recommendation Technology in Online News",
+    "url": "https://doi.org/10.1287/mnsc.2023.4954",
+    "venue": "Management Science",
+    "year": 2023
+   },
+   {
+    "authors": "Nyman, Kapadia, Tuckett",
+    "cited": 157,
+    "key": "https://openalex.org/W3139995863",
+    "title": "News and narratives in financial systems: Exploiting big data for systemic risk assessment",
+    "url": "https://doi.org/10.1016/j.jedc.2021.104119",
+    "venue": "Journal of Economic Dynamics and Control",
+    "year": 2021
+   },
+   {
+    "authors": "Glaeser et al.",
+    "cited": 579,
+    "key": "https://openalex.org/W2543658475",
+    "title": "A Real Estate Boom with Chinese Characteristics",
+    "url": "https://doi.org/10.1257/jep.31.1.93",
+    "venue": "The Journal of Economic Perspectives",
+    "year": 2017
+   },
+   {
+    "authors": "Varian",
+    "cited": 2249,
+    "key": "https://openalex.org/W2155419203",
+    "title": "Big Data: New Tricks for Econometrics",
+    "url": "https://doi.org/10.1257/jep.28.2.3",
+    "venue": "The Journal of Economic Perspectives",
+    "year": 2014
+   }
+  ],
+  "related_kind": "search",
+  "score": 1,
+  "scores": {
+   "Housing Market": 1
+  },
+  "title": "Algorithms for Predictive Analytics: Communication, Privacy and Weights",
+  "url": "https://www.nber.org/papers/w36078"
  }
 }
