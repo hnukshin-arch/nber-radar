@@ -10097,5 +10097,286 @@
   },
   "title": "Algorithms for Predictive Analytics: Communication, Privacy and Weights",
   "url": "https://www.nber.org/papers/w36078"
+ },
+ "w36088": {
+  "abstract": "The origins of modern financial globalization are often traced to the emergence of the Eurodollar market in the 1960s, but its implications for monetary policy under Bretton Woods remain unclear. This paper revisits international monetary transmission between 1948 and 1971 using a new monthly series of exogenous U.S. monetary policy shocks based on unanticipated daily changes in the Fed discount rate. We show that U.S. monetary tightening strongly affected U.S. inflation, output, and unemployment, while attracting capital inflows primarily through borrowing Eurodollars from the foreign branches of U.S. banks. After the restoration of current account convertibility in 1958, U.S. monetary shocks also increased Eurodollar and foreign interest rates, pointing to growing international financial integration. However, they had no significant effects on foreign output or credit, suggesting that domestic financial regulation and market segmentation continued to insulate Japanese and European economies from international shocks despite the expansion of offshore dollar markets.",
+  "added": "2026-12-08",
+  "authors": "Guillaume Bazot, Eric Monnet, Matthias Morys",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-12-08",
+  "field": "External Debt",
+  "hits": {
+   "External Debt": [
+    "current account"
+   ]
+  },
+  "id": "w36088",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36088/w36088.pdf",
+  "related": [
+   {
+    "authors": "Sachs, Cooper, Fischer",
+    "cited": 965,
+    "key": "https://openalex.org/W2068778876",
+    "title": "The Current Account and Macroeconomic Adjustment in the 1970s",
+    "url": "https://doi.org/10.2307/2534399",
+    "venue": "Brookings Papers on Economic Activity",
+    "year": 1981
+   },
+   {
+    "authors": "Obstfeld, Rogoff",
+    "cited": 742,
+    "key": "https://openalex.org/W2137016177",
+    "title": "Global Current Account Imbalances and Exchange Rate Adjustments",
+    "url": "https://doi.org/10.1353/eca.2005.0020",
+    "venue": "Brookings Papers on Economic Activity",
+    "year": 2005
+   },
+   {
+    "authors": "Dou",
+    "cited": 62,
+    "key": "https://openalex.org/W3124005734",
+    "title": "The Debt-Contracting Value of Accounting Numbers and Financial Covenant Renegotiation",
+    "url": "https://doi.org/10.1287/mnsc.2018.3276",
+    "venue": "Management Science",
+    "year": 2019
+   },
+   {
+    "authors": "Piazzesi, Swanson",
+    "cited": 414,
+    "key": "https://openalex.org/W3123011181",
+    "title": "Futures prices as risk-adjusted forecasts of monetary policy",
+    "url": "https://doi.org/10.1016/j.jmoneco.2008.04.003",
+    "venue": "Journal of Monetary Economics",
+    "year": 2008
+   },
+   {
+    "authors": "Cram, Grotteria",
+    "cited": 68,
+    "key": "https://openalex.org/W4221137298",
+    "title": "Real-time price discovery via verbal communication: Method and application to Fedspeak",
+    "url": "https://doi.org/10.1016/j.jfineco.2021.12.004",
+    "venue": "Journal of Financial Economics",
+    "year": 2022
+   }
+  ],
+  "related_kind": "search",
+  "score": 1,
+  "scores": {
+   "External Debt": 1
+  },
+  "title": "Where It All Begins: Eurodollars and International Monetary Policy Transmission under Bretton Woods",
+  "url": "https://www.nber.org/papers/w36088"
+ },
+ "w36089": {
+  "abstract": "We propose a method for estimating and simulating dynamic structural models in which the rational-expectations decision rule is replaced by the forward pass of a pre-trained large language model. We consider a calibrated two-asset life-cycle model of consumption and saving with unemployment risk. We hold the economic environment and estimation targets strictly fixed, while replacing the optimizing policy of a rational household with that of a frozen, pre-trained language model, which we call an AI agent. We benchmark the resulting estimation against the model’s rational-expectations solution. Frontier language models match standard life-cycle and cross-sectional untargeted moments, while jointly reproducing a set of empirical consumption puzzles that the rational benchmark misses. These include the spending cliff at unemployment-benefit exhaustion, large marginal propensities to consume out of large windfalls, excess sensitivity to anticipated payments, source-dependence of consumption behavior, and widespread pre-retirement withdrawals from retirement accounts. We show that AI agents are able to match these empirical regularities simultaneously in a single calibrated economy disciplined only by static balance-sheet moments, with no parameters or prompts fit to any of the spending responses. We apply the model to evaluate counterfactual reforms to the design of social insurance, a setting where the rational model’s poor empirical fit to the governing empirical moments limits its applicability.",
+  "added": "2026-12-08",
+  "authors": "Antonio Coppola, Andreas Schaab",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-12-08",
+  "field": "Heterogeneous Agent Models",
+  "hits": {
+   "Heterogeneous Agent Models": [
+    "marginal propensities to consume"
+   ]
+  },
+  "id": "w36089",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36089/w36089.pdf",
+  "related": [
+   {
+    "authors": "Carroll et al.",
+    "cited": 451,
+    "key": "https://openalex.org/W3121974814",
+    "title": "The distribution of wealth and the marginal propensity to consume",
+    "url": "https://doi.org/10.3982/qe694",
+    "venue": "Quantitative Economics",
+    "year": 2017
+   },
+   {
+    "authors": "Caiani et al.",
+    "cited": 437,
+    "key": "https://openalex.org/W3122161814",
+    "title": "Agent based-stock flow consistent macroeconomics: Towards a benchmark model",
+    "url": "https://doi.org/10.1016/j.jedc.2016.06.001",
+    "venue": "Journal of Economic Dynamics and Control",
+    "year": 2016
+   },
+   {
+    "authors": "Aghion, Banerjee, Piketty",
+    "cited": 474,
+    "key": "https://openalex.org/W2129138051",
+    "title": "Dualism and Macroeconomic Volatility",
+    "url": "https://doi.org/10.1162/003355399556296",
+    "venue": "The Quarterly Journal of Economics",
+    "year": 1999
+   },
+   {
+    "authors": "Sachs, Cooper, Fischer",
+    "cited": 965,
+    "key": "https://openalex.org/W2068778876",
+    "title": "The Current Account and Macroeconomic Adjustment in the 1970s",
+    "url": "https://doi.org/10.2307/2534399",
+    "venue": "Brookings Papers on Economic Activity",
+    "year": 1981
+   },
+   {
+    "authors": "Stiglitz",
+    "cited": 436,
+    "key": "https://openalex.org/W2104522459",
+    "title": "RETHINKING MACROECONOMICS: WHAT FAILED, AND HOW TO REPAIR IT",
+    "url": "https://doi.org/10.1111/j.1542-4774.2011.01030.x",
+    "venue": "Journal of the European Economic Association",
+    "year": 2011
+   }
+  ],
+  "related_kind": "search",
+  "score": 1,
+  "scores": {
+   "Heterogeneous Agent Models": 1
+  },
+  "title": "Structural Macroeconomics with AI Agents",
+  "url": "https://www.nber.org/papers/w36089"
+ },
+ "w36096": {
+  "abstract": "We study racial disparities in the acceptance of purchase offers for single-family homes using records of winning and losing bids in the Denver and Colorado Springs metropolitan areas from 2014 to 2024. Comparing offers for the same listing and conditioning on price, financing, contract terms, and buyer-agent fixed effects, we estimate that Asian, Black, and Hispanic bidders are 3.5, 4.1, and 4.3 percentage points less likely, respectively, to win than comparable white bidders. A conditional logit model estimated on sales by individual sellers implies bid-equivalent penalties of 1.1-1.6 percent. The estimated penalties are larger for listings with more bidders and in faster-moving markets, consistent with stronger seller alternatives expanding the scope for non-price considerations. The estimated penalties also vary with seller and neighborhood characteristics. These findings identify offer acceptance as an important margin of racial disparity in access to homeownership.",
+  "added": "2026-12-08",
+  "authors": "Zach Babat, Jonathan Goodman, Lu Han, Christopher Timmins",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-12-08",
+  "field": "Housing Market",
+  "hits": {
+   "Housing Market": [
+    "homeownership",
+    "housing"
+   ]
+  },
+  "id": "w36096",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36096/w36096.pdf",
+  "related": [
+   {
+    "authors": "Hilber, Turner",
+    "cited": 148,
+    "key": "https://openalex.org/W1576425279",
+    "title": "The Mortgage Interest Deduction and its Impact on Homeownership Decisions",
+    "url": "https://doi.org/10.1162/rest_a_00427",
+    "venue": "The Review of Economics and Statistics",
+    "year": 2013
+   },
+   {
+    "authors": "Case, Shiller",
+    "cited": 1695,
+    "key": "https://openalex.org/W2049743915",
+    "title": "Is There a Bubble in the Housing Market?",
+    "url": "https://doi.org/10.1353/eca.2004.0004",
+    "venue": "Brookings Papers on Economic Activity",
+    "year": 2003
+   },
+   {
+    "authors": "Sáiz",
+    "cited": 737,
+    "key": "https://openalex.org/W1966748017",
+    "title": "Immigration and housing rents in American cities",
+    "url": "https://doi.org/10.1016/j.jue.2006.07.004",
+    "venue": "Journal of Urban Economics",
+    "year": 2006
+   },
+   {
+    "authors": "Mian, Sufi",
+    "cited": 211,
+    "key": "https://openalex.org/W3124655146",
+    "title": "Credit Supply and Housing Speculation",
+    "url": "https://doi.org/10.1093/rfs/hhab034",
+    "venue": "Review of Financial Studies",
+    "year": 2018
+   },
+   {
+    "authors": "Smith, Smith",
+    "cited": 413,
+    "key": "https://openalex.org/W1973473204",
+    "title": "Bubble, Bubble, Where's the Housing Bubble?",
+    "url": "https://doi.org/10.1353/eca.2006.0019",
+    "venue": "Brookings Papers on Economic Activity",
+    "year": 2006
+   }
+  ],
+  "related_kind": "search",
+  "score": 4,
+  "scores": {
+   "Housing Market": 4
+  },
+  "title": "Not All Bids Are Equal: Racial Gaps in the Housing Market",
+  "url": "https://www.nber.org/papers/w36096"
+ },
+ "w36108": {
+  "abstract": "Why is corporate credit expensive in developing economies? We study banks’ market power using Bangladesh’s 2009 lending rate cap and credit registry data. Using difference-in-differences designs with variation in pre-regulation branch-level interest rates, we find that a one-percentage-point cap-induced rate reduction increased outstanding corporate lending by 36% through increases in the number of loans and average loan balances. We find no statistically significant increase in measured portfolio risk and no pricing spillovers to other product segments. The findings are consistent with banks’ pricing power restricting corporate credit provision and highlight competition among banks as an important margin of financial development.",
+  "added": "2026-12-08",
+  "authors": "Yusuke Kuroishi, Cameron LaPoint, Yuhei Miyauchi",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-12-08",
+  "field": "Corporate / Commercial Debt",
+  "hits": {
+   "Corporate / Commercial Debt": [
+    "corporate credit"
+   ]
+  },
+  "id": "w36108",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36108/w36108.pdf",
+  "related": [
+   {
+    "authors": "Ivanov, Kruttli, Watugala",
+    "cited": 263,
+    "key": "https://openalex.org/W4389499057",
+    "title": "Banking on Carbon: Corporate Lending and Cap-and-Trade Policy",
+    "url": "https://doi.org/10.1093/rfs/hhad085",
+    "venue": "Review of Financial Studies",
+    "year": 2023
+   },
+   {
+    "authors": "Demski",
+    "cited": 179,
+    "key": "https://openalex.org/W2103010701",
+    "title": "Corporate Conflicts of Interest",
+    "url": "https://doi.org/10.1257/089533003765888421",
+    "venue": "The Journal of Economic Perspectives",
+    "year": 2003
+   },
+   {
+    "authors": "Nikolov, Schmid, Steri",
+    "cited": 104,
+    "key": "https://openalex.org/W1970220842",
+    "title": "Dynamic corporate liquidity",
+    "url": "https://doi.org/10.1016/j.jfineco.2017.06.018",
+    "venue": "Journal of Financial Economics",
+    "year": 2018
+   },
+   {
+    "authors": "Jankowitsch, Nagler, Subrahmanyam",
+    "cited": 185,
+    "key": "https://openalex.org/W3121488875",
+    "title": "The determinants of recovery rates in the US corporate bond market",
+    "url": "https://doi.org/10.1016/j.jfineco.2014.06.001",
+    "venue": "Journal of Financial Economics",
+    "year": 2014
+   },
+   {
+    "authors": "Djankov et al.",
+    "cited": 1154,
+    "key": "https://openalex.org/W3022330239",
+    "title": "The Effect of Corporate Taxes on Investment and Entrepreneurship",
+    "url": "https://doi.org/10.1257/mac.2.3.31",
+    "venue": "American Economic Journal Macroeconomics",
+    "year": 2010
+   }
+  ],
+  "related_kind": "search",
+  "score": 1,
+  "scores": {
+   "Corporate / Commercial Debt": 1
+  },
+  "title": "Interest Rate Caps, Corporate Lending, and Bank Market Power: Evidence from Bangladesh",
+  "url": "https://www.nber.org/papers/w36108"
  }
 }
