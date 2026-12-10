@@ -750,6 +750,7 @@ footer{margin-top:50px;font-size:12px;color:var(--mute);line-height:1.7;border-t
   <div><div class="eyebrow">NBER Working Papers</div><h1>NBER Literature Radar</h1></div>
 </header>
 <p id="sub"></p>
+<div id="notice" hidden style="margin-top:12px;padding:10px 14px;border-radius:10px;font-size:13px;line-height:1.6;background:var(--soft);border:1px solid var(--line);color:var(--sub)"></div>
 <nav><a href="#papers" id="tab-papers">논문</a><a href="#settings" id="tab-settings">설정</a></nav>
 
 <section id="view-papers">
@@ -787,6 +788,19 @@ const backN = PAPERS.filter(p => p.backfill).length;
 document.getElementById('sub').textContent =
   `마지막 업데이트 ${D.updated} · 누적 ${PAPERS.length}편` + (backN ? ` (과거 불러오기 ${backN}편 포함)` : '')
   + (D.latest ? ` · 최근 발행분(${D.latest}) ${latestN}편` : '');
+
+(() => {   // NBER 장애 / 자동 보충 안내
+  const R = D.run || {}, el = document.getElementById('notice');
+  let t = '';
+  if (R.down_since)
+    t = `⚠ <b>NBER 웹사이트에 접속할 수 없어</b> ${esc(R.down_since)}부터 새 논문을 받지 못하고 있습니다 (마지막 시도 ${esc(R.last_fail || '')}).
+         복구되면 그동안 빠진 논문을 자동으로 채웁니다. 이미 받은 논문은 그대로 볼 수 있어요.`;
+  else if (R.catchup_from)
+    t = `⏳ NBER 장애로 빠진 기간(${esc(R.catchup_from)} 전후)을 채우는 중입니다 — ${R.catchup?.added ?? 0}편 추가, 다음 실행에서 이어서.`;
+  else if (R.last_catchup && R.last_catchup.finished >= (D.latest || ''))
+    t = `✓ NBER 장애 기간 보충 완료 — ${esc(R.last_catchup.from)} 이후 빠졌던 관심분야 논문 ${R.last_catchup.added}편을 채웠습니다.`;
+  if (t) { el.innerHTML = t; el.hidden = false; if (R.down_since) el.style.borderColor = 'var(--accent)'; }
+})();
 
 /* ── 논문 탭 ─────────────────────────────────────────── */
 function fieldGroups(){
@@ -1119,6 +1133,7 @@ def build_site(store):
         "updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M KST"),
         "latest": max((p["added"] for p in papers if not p.get("backfill")), default=""),
         "backfill": {"request": BACKFILL.get("request"), "status": BACKFILL.get("status") or {}},
+        "run": BACKFILL.get("run") or {},
         "repo": os.environ.get("GITHUB_REPOSITORY", ""),
         "config": CONFIG,
         "papers": papers,
@@ -1392,7 +1407,14 @@ def main():
 
     # 이미 모은 논문만 건너뛰고 RSS 전체를 매번 다시 분류한다.
     # → 설정에서 분야를 새로 넣으면 이번 주 발행분 중 해당 논문이 바로 들어온다.
-    feed = fetch_nber_feed()
+    run_path = Path(SETTINGS["data_dir"]) / "run_status.json"
+    run = _load_json(run_path)
+    try:
+        feed = fetch_nber_feed()
+        nber_ok = True
+    except Exception as e:  # noqa: BLE001  NBER 사이트 장애 등 → 사이트는 그대로 두고 다음 실행에서 재시도
+        print(f"! NBER RSS unavailable: {e}")
+        feed, nber_ok = [], False
     matched = []
     for p in feed:
         if p["id"] in store:
@@ -1409,16 +1431,37 @@ def main():
         p["date"] = stamp
         store[p["id"]] = {**{k: p.get(k) for k in KEEP_KEYS}, "added": stamp}
 
+    # 실행 상태: NBER 장애가 시작된 날, 마지막 정상 수집일
+    if nber_ok:
+        gap_from = run.get("down_since") and run.get("last_ok")
+        run.update(last_ok=stamp, down_since=None)
+        if gap_from:
+            run["catchup_from"] = gap_from      # 장애 동안 RSS에서 빠졌을 수 있는 기간
+    else:
+        run["down_since"] = run.get("down_since") or stamp
+        run["last_fail"] = now.strftime("%Y-%m-%d %H:%M KST")
+
     # 과거 불러오기: 새 요청이 있거나 지난번에 다 못 끝냈으면 실행
     status_path = Path(SETTINGS["data_dir"]) / "backfill_status.json"
     bstatus = _load_json(status_path)
     req = backfill_request()
+    deadline = time.time() + SETTINGS["backfill_minutes"] * 60
+
+    # 장애 복구 후 자동 보충 (사용자 요청과 별개로 조용히 실행, 상태는 run_status.json에)
+    if nber_ok and run.get("catchup_from"):
+        cfrom = (datetime.fromisoformat(run["catchup_from"]) - timedelta(days=7)).date().isoformat()
+        cst = run_backfill(store, {"from": cfrom, "requested_at": f"catchup-{run['catchup_from']}"},
+                           run.get("catchup") or {}, stamp, deadline)
+        run["catchup"] = cst
+        if cst.get("state") == "done":
+            run["catchup_from"] = None
+            run["last_catchup"] = {"from": cfrom, "added": cst.get("added", 0), "finished": stamp}
+
     if req and (bstatus.get("request") != req["requested_at"] or bstatus.get("state") == "running"
                 or bstatus.get("state") == "error"):
-        deadline = time.time() + SETTINGS["backfill_minutes"] * 60
         bstatus = run_backfill(store, req, bstatus, stamp, deadline)
         bstatus["updated"] = now.strftime("%Y-%m-%d %H:%M KST")
-    BACKFILL.update(request=req, status=bstatus)
+    BACKFILL.update(request=req, status=bstatus, run=run)
 
     keep = (now - timedelta(days=SETTINGS["store_keep_days"])).date().isoformat()
     store = {k: v for k, v in store.items() if v.get("added", stamp) >= keep}
@@ -1446,6 +1489,7 @@ def main():
     _save_json(store_path, store)
     if bstatus:
         _save_json(status_path, bstatus)
+    _save_json(run_path, run)
 
 
 if __name__ == "__main__":
