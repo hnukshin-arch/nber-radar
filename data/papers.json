@@ -10378,5 +10378,152 @@
   },
   "title": "Interest Rate Caps, Corporate Lending, and Bank Market Power: Evidence from Bangladesh",
   "url": "https://www.nber.org/papers/w36108"
+ },
+ "w36122": {
+  "abstract": "A body of compelling evidence shows that reductions in bank credit supply to corporate customers lead to declines in employment and credit at affected firms. I characterize the aggregate implications of these cross-sectional effects. I aggregate these effects using a model that connects firm-level, regional, and aggregate responses. The model explicitly incorporates the key general equilibrium effects that cross-sectional regressions difference out. Cross-sectional employment and credit elasticities are informative but insufficient to identify aggregate effects of credit supply shocks. Regional and spillover estimates discipline the strength of general equilibrium effects. These pieces of evidence put together imply that the macroeconomic elasticity of output to bank lending supply is large.",
+  "added": "2026-12-17",
+  "authors": "Juan Herreño",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-12-17",
+  "field": "Corporate / Commercial Debt",
+  "hits": {
+   "Corporate / Commercial Debt": [
+    "credit supply"
+   ]
+  },
+  "id": "w36122",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36122/w36122.pdf",
+  "related": [
+   {
+    "authors": "Hirtle",
+    "cited": 228,
+    "key": "https://openalex.org/W3122713524",
+    "title": "Credit derivatives and bank credit supply",
+    "url": "https://doi.org/10.1016/j.jfi.2008.08.001",
+    "venue": "Journal of Financial Intermediation",
+    "year": 2008
+   },
+   {
+    "authors": "Becker, Ivashina",
+    "cited": 626,
+    "key": "https://openalex.org/W3124622014",
+    "title": "Cyclicality of credit supply: Firm level evidence",
+    "url": "https://doi.org/10.1016/j.jmoneco.2013.10.002",
+    "venue": "Journal of Monetary Economics",
+    "year": 2013
+   },
+   {
+    "authors": "Bofondi, Carpinelli, Sette",
+    "cited": 354,
+    "key": "https://openalex.org/W3122239711",
+    "title": "Credit Supply During a Sovereign Debt Crisis",
+    "url": "https://doi.org/10.1093/jeea/jvx020",
+    "venue": "Journal of the European Economic Association",
+    "year": 2017
+   },
+   {
+    "authors": "Valencia",
+    "cited": 163,
+    "key": "https://openalex.org/W1986457495",
+    "title": "Aggregate Uncertainty and the Supply of Credit",
+    "url": "https://doi.org/10.1016/j.jbankfin.2017.05.001",
+    "venue": "Journal of Banking & Finance",
+    "year": 2013
+   },
+   {
+    "authors": "Love, Preve, Sarria‐Allende",
+    "cited": 884,
+    "key": "https://openalex.org/W3124692806",
+    "title": "Trade credit and bank credit: Evidence from recent financial crises",
+    "url": "https://doi.org/10.1016/j.jfineco.2005.11.002",
+    "venue": "Journal of Financial Economics",
+    "year": 2006
+   }
+  ],
+  "related_kind": "search",
+  "score": 4,
+  "scores": {
+   "Corporate / Commercial Debt": 4
+  },
+  "title": "Aggregating the Effect of Bank Credit Supply Shocks on Firms",
+  "url": "https://www.nber.org/papers/w36122"
+ },
+ "w36145": {
+  "abstract": "How should price indices treat durable goods like housing, which are debt-financed, held for years, and resold? The U.S. Consumer Price Index equates owner costs with rental costs, which is correct if households are always indifferent between owning and renting. The substantial divergence of rents and one-period user cost of owner-occupied housing challenges that assumption. In this paper, we derive price indexes for shelter allowing for heterogeneous preferences and transaction costs, which can rationalize that divergence. Our preferred index first calculates the shift in the value function associated with changing housing market conditions, and then allocates that shift over time based on the time path of changes in non-durable consumption. We provide a tractable first-order approximation using a dynamic version of Shephard’s Lemma. To implement our approach, we calibrate a dynamic model of tenure choice using results from a custom survey and other empirical moments. Our shelter index rises nearly eight percentage points more than the official measure over the 2020-2025 period.",
+  "added": "2026-12-17",
+  "authors": "Gabriel Chodorow-Reich, Edward L. Glaeser, Xavier Jaravel, Avi Lipton",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-12-17",
+  "field": "Housing Market",
+  "hits": {
+   "Corporate / Commercial Debt": [
+    "debt-financed"
+   ],
+   "Housing Market": [
+    "homeownership",
+    "housing",
+    "rental",
+    "rents"
+   ]
+  },
+  "id": "w36145",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36145/w36145.pdf",
+  "related": [
+   {
+    "authors": "Halket, Custoza",
+    "cited": 50,
+    "key": "https://openalex.org/W1606476618",
+    "title": "Homeownership and the scarcity of rentals",
+    "url": "https://doi.org/10.1016/j.jmoneco.2015.08.003",
+    "venue": "Journal of Monetary Economics",
+    "year": 2015
+   },
+   {
+    "authors": "Goodman, Mayer",
+    "cited": 347,
+    "key": "https://openalex.org/W2787389451",
+    "title": "Homeownership and the American Dream",
+    "url": "https://doi.org/10.1257/jep.32.1.31",
+    "venue": "The Journal of Economic Perspectives",
+    "year": 2018
+   },
+   {
+    "authors": "Eriksen, Ross",
+    "cited": 128,
+    "key": "https://openalex.org/W3122127560",
+    "title": "Housing Vouchers and the Price of Rental Housing",
+    "url": "https://doi.org/10.1257/pol.20130064",
+    "venue": "American Economic Journal Economic Policy",
+    "year": 2015
+   },
+   {
+    "authors": "Paz-Pardo",
+    "cited": 50,
+    "key": "https://openalex.org/W4390427433",
+    "title": "Homeownership and Portfolio Choice over the Generations",
+    "url": "https://doi.org/10.1257/mac.20200473",
+    "venue": "American Economic Journal Macroeconomics",
+    "year": 2023
+   },
+   {
+    "authors": "Hilber, Turner",
+    "cited": 161,
+    "key": "https://openalex.org/W1576425279",
+    "title": "The Mortgage Interest Deduction and its Impact on Homeownership Decisions",
+    "url": "https://doi.org/10.1162/rest_a_00427",
+    "venue": "The Review of Economics and Statistics",
+    "year": 2013
+   }
+  ],
+  "related_kind": "search",
+  "score": 6,
+  "scores": {
+   "Corporate / Commercial Debt": 1,
+   "Housing Market": 6
+  },
+  "title": "Homeownership and the Cost of Living",
+  "url": "https://www.nber.org/papers/w36145"
  }
 }
