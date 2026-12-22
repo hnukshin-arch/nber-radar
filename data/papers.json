@@ -10525,5 +10525,75 @@
   },
   "title": "Homeownership and the Cost of Living",
   "url": "https://www.nber.org/papers/w36145"
+ },
+ "w36165": {
+  "abstract": "We study analytically the optimal joint interest rate and central bank balance sheet policies in a macro model with financial sector, sticky prices, aggregate and idiosyncratic risk. The optimal policy mix ensures (i) efficient paths of aggregate output and consumption, and (ii) efficient distributions of consumption and risk across agents. Interest rate policy alone can achieve aggregate efficiency. However, prior balance sheet expansions require more aggressive interest rate movements going forward. Addressing both aggregate and distributional efficiency requires dynamic balance sheet management. The role of balance sheet policy is preparatory. It ensures efficient exposure to interest rate risk, such that the subsequent interest rate move, delivering optimal aggregate outcomes, also achieves distributional efficiency.",
+  "added": "2026-12-22",
+  "authors": "Andrey Alexandrov, Markus K. Brunnermeier",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-12-22",
+  "field": "Heterogeneous Agent Models",
+  "hits": {
+   "Heterogeneous Agent Models": [
+    "idiosyncratic risk"
+   ]
+  },
+  "id": "w36165",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36165/w36165.pdf",
+  "related": [
+   {
+    "authors": "Bilbiie, Ragot",
+    "cited": 74,
+    "key": "https://openalex.org/W2583797410",
+    "title": "Optimal monetary policy and liquidity with heterogeneous households",
+    "url": "https://doi.org/10.1016/j.red.2020.10.003",
+    "venue": "Review of Economic Dynamics",
+    "year": 2020
+   },
+   {
+    "authors": "Angeloni, Faia, Duca",
+    "cited": 230,
+    "key": "https://openalex.org/W3123953577",
+    "title": "Monetary policy and risk taking",
+    "url": "https://doi.org/10.1016/j.jedc.2014.12.001",
+    "venue": "Journal of Economic Dynamics and Control",
+    "year": 2014
+   },
+   {
+    "authors": "Cúrdia, Woodford",
+    "cited": 489,
+    "key": "https://openalex.org/W3123238337",
+    "title": "Credit Frictions and Optimal Monetary Policy",
+    "url": "https://doi.org/10.1016/j.jmoneco.2016.10.003",
+    "venue": "Journal of Monetary Economics",
+    "year": 2016
+   },
+   {
+    "authors": "Acharya, Challe, Dogra",
+    "cited": 111,
+    "key": "https://openalex.org/W3007153825",
+    "title": "Optimal Monetary Policy According to HANK",
+    "url": "https://doi.org/10.1257/aer.20200239",
+    "venue": "American Economic Review",
+    "year": 2023
+   },
+   {
+    "authors": "Galí, Monacelli",
+    "cited": 580,
+    "key": "https://openalex.org/W3121145302",
+    "title": "Optimal monetary and fiscal policy in a currency union",
+    "url": "https://doi.org/10.1016/j.jinteco.2008.02.007",
+    "venue": "Journal of International Economics",
+    "year": 2008
+   }
+  ],
+  "related_kind": "search",
+  "score": 1,
+  "scores": {
+   "Heterogeneous Agent Models": 1
+  },
+  "title": "Optimal (Un)Conventional Monetary Policy",
+  "url": "https://www.nber.org/papers/w36165"
  }
 }
