@@ -10595,5 +10595,504 @@
   },
   "title": "Optimal (Un)Conventional Monetary Policy",
   "url": "https://www.nber.org/papers/w36165"
+ },
+ "w36167": {
+  "abstract": "The cryptocurrency market reached $4.31 trillion in total market capitalization in October 2025, about 14 percent of US GDP, and by December 2026 Bitcoin had lost almost 70 percent of its peak value. We quantify the macroeconomic impact of a 70 percent decline in the price of Bitcoin and the accompanying crypto winter through three channels: direct wealth effects on household consumption and firms’ capital expenditures; financial spillovers that tighten credit supply and depress consumption and investment further; and a macroeconomic multiplier that amplifies the aggregate demand shortfall. Our baseline estimate is a GDP decline of $76 billion per year (0.25 percent of GDP). A two-tier reverse stress test finds that the ecosystem must reach approximately $17 trillion before the output cost of a 70 percent decline reaches 1 percent of GDP, and $33 trillion before it reaches 2 percent of GDP. Ownership diffusion of crypto assets amplifies the direct impact on consumption and reduces these thresholds, whereas Fed liquidity support to ease funding pressures from large crypto deposit withdrawals attenuates the financial spillover and raises them.",
+  "added": "2026-12-29",
+  "authors": "Francesco Bianchi, Guillermo Ordoñez, David E. Rappoport",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-12-29",
+  "field": "Corporate / Commercial Debt",
+  "hits": {
+   "Corporate / Commercial Debt": [
+    "credit supply"
+   ]
+  },
+  "id": "w36167",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36167/w36167.pdf",
+  "related": [
+   {
+    "authors": "Gorton et al.",
+    "cited": 42,
+    "key": "https://openalex.org/W4408461134",
+    "title": "Leverage and Stablecoin Pegs",
+    "url": "https://doi.org/10.1017/s0022109025000134",
+    "venue": "Journal of Financial and Quantitative Analysis",
+    "year": 2025
+   },
+   {
+    "authors": "Stock, Watson",
+    "cited": 2093,
+    "key": "https://openalex.org/W4234722734",
+    "title": "Vector Autoregressions",
+    "url": "https://doi.org/10.1257/jep.15.4.101",
+    "venue": "The Journal of Economic Perspectives",
+    "year": 2001
+   },
+   {
+    "authors": "Fama, French",
+    "cited": 3830,
+    "key": "https://openalex.org/W2131055507",
+    "title": "The Capital Asset Pricing Model: Theory and Evidence",
+    "url": "https://doi.org/10.1257/0895330042162430",
+    "venue": "The Journal of Economic Perspectives",
+    "year": 2004
+   },
+   {
+    "authors": "Hausman",
+    "cited": 791,
+    "key": "https://openalex.org/W2131275242",
+    "title": "Mismeasured Variables in Econometric Analysis: Problems from the Right and Problems from the Left",
+    "url": "https://doi.org/10.1257/jep.15.4.57",
+    "venue": "The Journal of Economic Perspectives",
+    "year": 2001
+   },
+   {
+    "authors": "Anderson, Johnson, Koyama",
+    "cited": 189,
+    "key": "https://openalex.org/W3124752176",
+    "title": "Jewish Persecutions and Weather Shocks: 1100–1800",
+    "url": "https://doi.org/10.1111/ecoj.12331",
+    "venue": "The Economic Journal",
+    "year": 2016
+   }
+  ],
+  "related_kind": "search",
+  "score": 1,
+  "scores": {
+   "Corporate / Commercial Debt": 1
+  },
+  "title": "The Macroeconomic Effects of a Crypto Winter",
+  "url": "https://www.nber.org/papers/w36167"
+ },
+ "w36180": {
+  "abstract": "Community opposition to data centers poses political risk to the AI build-out. Where county boards decide land use, we compare members’ electoral prospects with other county officials’, in matched counties with and without 2024–2025 data-center proposals, across two election cycles using county-by-cycle fixed effects. Members of counties entertaining data centers were 24–38 percentage points less likely to seek re-election or lost primary votes in 2026. Consistent with these consequences, boards facing voters adopted moratoria that year eleven times as often as others. As moratorium counties hold significant shares of proposed capacity and the best remaining sites, stocks of developers building there underperform.",
+  "added": "2026-12-29",
+  "authors": "Junho Choi, Harrison Hong",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-12-29",
+  "field": "Housing Market",
+  "hits": {
+   "Housing Market": [
+    "land use"
+   ]
+  },
+  "id": "w36180",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36180/w36180.pdf",
+  "related": [
+   {
+    "authors": "Bargain, Boutin, Champeaux",
+    "cited": 76,
+    "key": "https://openalex.org/W2804600776",
+    "title": "Women's Political Participation and Intrahousehold Empowerment: Evidence from the Egyptian Arab Spring",
+    "url": "https://doi.org/10.2139/ssrn.3185227",
+    "venue": "Journal of Development Economics",
+    "year": 2019
+   },
+   {
+    "authors": "Chang, He, Mi",
+    "cited": 81,
+    "key": "https://openalex.org/W4399359442",
+    "title": "Climate risk and payout flexibility around the world",
+    "url": "https://doi.org/10.1016/j.jbankfin.2024.107233",
+    "venue": "Journal of Banking & Finance",
+    "year": 2024
+   },
+   {
+    "authors": "Kunreuther, Michel‐Kerjan",
+    "cited": 127,
+    "key": "https://openalex.org/W3122470733",
+    "title": "Policy: Watch Challenges for Terrorism Risk Insurance in the United States",
+    "url": "https://doi.org/10.1257/0895330042632717",
+    "venue": "The Journal of Economic Perspectives",
+    "year": 2004
+   },
+   {
+    "authors": "Martin et al.",
+    "cited": 476,
+    "key": "https://openalex.org/W3124367753",
+    "title": "Industry Compensation under Relocation Risk: A Firm-Level Analysis of the EU Emissions Trading Scheme",
+    "url": "https://doi.org/10.1257/aer.104.8.2482",
+    "venue": "American Economic Review",
+    "year": 2014
+   },
+   {
+    "authors": "Grosfeld, Sakalli, Zhuravskaya",
+    "cited": 115,
+    "key": "https://openalex.org/W3016441783",
+    "title": "Middleman Minorities and Ethnic Violence: Anti-Jewish Pogroms in the Russian Empire",
+    "url": "https://doi.org/10.1093/restud/rdz001",
+    "venue": "The Review of Economic Studies",
+    "year": 2019
+   }
+  ],
+  "related_kind": "search",
+  "score": 1,
+  "scores": {
+   "Housing Market": 1
+  },
+  "title": "Data-Center Backlash and Political Risk to the AI Build-Out",
+  "url": "https://www.nber.org/papers/w36180"
+ },
+ "w36186": {
+  "abstract": "Production networks determine who receives business income and bears its risk. We study how this allocation affects precautionary saving, capital, and wealth. We show analytically that greater dispersion in entrepreneurs’ exposure to sectoral shocks raises average saving even when aggregate income is identical in every state. We then develop a dynamic economy with incomplete markets in which input-output linkages determine profits and entrepreneurs save subject to borrowing constraints. With three identical sectors, concentrating intermediate purchases on a common supplier raises average individual income variance by 22 percent and increases wealth inequality, while aggregate capital changes little. In a model calibrated to the U.S. economy, the same experiment reduces aggregate capital by 38 percent and lowers wealth inequality.",
+  "added": "2026-12-29",
+  "authors": "Andre Victor D. Luduvice, Eugenio I. Rojas, Felipe Saffie",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-12-29",
+  "field": "Heterogeneous Agent Models",
+  "hits": {
+   "Heterogeneous Agent Models": [
+    "borrowing constraints",
+    "incomplete markets",
+    "precautionary saving"
+   ]
+  },
+  "id": "w36186",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36186/w36186.pdf",
+  "related": [
+   {
+    "authors": "Karaivanov, Townsend",
+    "cited": 94,
+    "key": "https://openalex.org/W1751122322",
+    "title": "Dynamic Financial Constraints: Distinguishing Mechanism Design From Exogenously Incomplete Regimes",
+    "url": "https://doi.org/10.3982/ecta9126",
+    "venue": "Econometrica",
+    "year": 2014
+   },
+   {
+    "authors": "Park",
+    "cited": 110,
+    "key": "https://openalex.org/W2126299250",
+    "title": "Risk and Household Grain Management in Developing Countries",
+    "url": "https://doi.org/10.1111/j.1468-0297.2006.01124.x",
+    "venue": "The Economic Journal",
+    "year": 2006
+   },
+   {
+    "authors": "Kurosaki, Fafchamps",
+    "cited": 233,
+    "key": "https://openalex.org/W2151426046",
+    "title": "Insurance market efficiency and crop choices in Pakistan",
+    "url": "https://doi.org/10.1016/s0304-3878(01)00188-2",
+    "venue": "Journal of Development Economics",
+    "year": 2002
+   },
+   {
+    "authors": "Angelucci, Giorgi, Rasul",
+    "cited": 85,
+    "key": "https://openalex.org/W2598439834",
+    "title": "Consumption and Investment in Resource Pooling Family Networks",
+    "url": "https://doi.org/10.1111/ecoj.12534",
+    "venue": "The Economic Journal",
+    "year": 2017
+   },
+   {
+    "authors": "Boz, Durdu, LI",
+    "cited": 64,
+    "key": "https://openalex.org/W1582936077",
+    "title": "Emerging Market Business Cycles: The Role of Labor Market Frictions",
+    "url": "https://doi.org/10.1111/jmcb.12168",
+    "venue": "Journal of money, credit and banking",
+    "year": 2015
+   }
+  ],
+  "related_kind": "search",
+  "score": 3,
+  "scores": {
+   "Heterogeneous Agent Models": 3
+  },
+  "title": "Production Networks as Risk-Allocation Technologies: Static Neutrality and Dynamic Non-Neutrality",
+  "url": "https://www.nber.org/papers/w36186"
+ },
+ "w36187": {
+  "abstract": "Financial liberalization can stimulate growth but also fuel credit booms that end in crisis. We construct a new database of banking regulation policies for 18 advanced economies since World War II and isolate liberalizations that directly relax credit-supply constraints. Credit-supply liberalizations expand private credit and real activity. These credit expansions are concentrated in non-tradable sectors and not accompanied by higher interest rates, consistent with an outward shift in credit supply. The real gains are temporary, and medium-term crisis risk rises. These boom-bust dynamics are confined to credit-supply liberalizations. We find that such liberalizations improve welfare unless risk aversion is high.",
+  "added": "2026-12-29",
+  "authors": "Maximilian Grimm, Moritz Schularick, Emil Verner",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-12-29",
+  "field": "Corporate / Commercial Debt",
+  "hits": {
+   "Corporate / Commercial Debt": [
+    "credit-supply",
+    "private credit"
+   ]
+  },
+  "id": "w36187",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36187/w36187.pdf",
+  "related": [
+   {
+    "authors": "Mian, Sufi",
+    "cited": 200,
+    "key": "https://openalex.org/W3124655146",
+    "title": "Credit Supply and Housing Speculation",
+    "url": "https://doi.org/10.1093/rfs/hhab034",
+    "venue": "Review of Financial Studies",
+    "year": 2021
+   },
+   {
+    "authors": "Illing, Ono, Schlegl",
+    "cited": 40,
+    "key": "https://openalex.org/W2887380485",
+    "title": "Credit booms, debt overhang and secular stagnation",
+    "url": "https://doi.org/10.1016/j.euroecorev.2018.06.004",
+    "venue": "European Economic Review",
+    "year": 2018
+   },
+   {
+    "authors": "Tornell, Westermann, Martínez",
+    "cited": 138,
+    "key": "https://openalex.org/W2049556190",
+    "title": "Liberalization, Growth, and Financial Crises: Lessons from Mexico and the Developing World",
+    "url": "https://doi.org/10.1353/eca.2004.0009",
+    "venue": "Brookings Papers on Economic Activity",
+    "year": 2003
+   },
+   {
+    "authors": "Wojnilower, Friedman, Modigliani",
+    "cited": 295,
+    "key": "https://openalex.org/W2007979587",
+    "title": "The Central Role of Credit Crunches in Recent Financial History",
+    "url": "https://doi.org/10.2307/2534325",
+    "venue": "Brookings Papers on Economic Activity",
+    "year": 1980
+   },
+   {
+    "authors": "Brunnermeier",
+    "cited": 4308,
+    "key": "https://openalex.org/W3126113144",
+    "title": "Deciphering the Liquidity and Credit Crunch 2007–2008",
+    "url": "https://doi.org/10.1257/jep.23.1.77",
+    "venue": "The Journal of Economic Perspectives",
+    "year": 2009
+   }
+  ],
+  "related_kind": "search",
+  "score": 2,
+  "scores": {
+   "Corporate / Commercial Debt": 2
+  },
+  "title": "Financial Liberalizations, Booms, and Crashes",
+  "url": "https://www.nber.org/papers/w36187"
+ },
+ "w36194": {
+  "abstract": "We propose a demand-side theory of sovereign debt intolerance to explain why richer countries sustain higher debt-to-GDP ratios at lower spreads. We build a two-sector model of sovereign default in which rising income levels shift household spending towards non-tradable goods and raise their relative prices. As the default losses are incurred in tradables and scale with the size of the economy, they absorb a larger fraction of tradable income in high-income countries, strengthening their repayment incentives. We show that under homothetic preferences, proportional growth in both sectors leaves debt-to-GDP ratios and sovereign spreads unchanged, regardless of the degree of downward wage rigidity. With non-homothetic preferences, our calibrated model generates higher debt-to-GDP ratios and lower spreads in wealthier economies. Downward wage rigidity amplifies these effects. The model accounts for 37 percent of the observed rise in debt-to-GDP ratios with income and 21 percent of the decline in spreads, without targeting either relationship. Taken together, these cross-country patterns help distinguish between default cost specifications that are observationally equivalent at a fixed level of development.",
+  "added": "2026-12-29",
+  "authors": "Caio O. Dantas, Eugenio I. Rojas, Felipe Saffie, César Sosa-Padilla",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-12-29",
+  "field": "External Debt",
+  "hits": {
+   "External Debt": [
+    "sovereign debt",
+    "sovereign default",
+    "sovereign spreads"
+   ]
+  },
+  "id": "w36194",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36194/w36194.pdf",
+  "related": [
+   {
+    "authors": "Rebelo, Wang, Yang",
+    "cited": 34,
+    "key": "https://openalex.org/W3129169854",
+    "title": "Rare Disasters, Financial Development, and Sovereign Debt",
+    "url": "https://doi.org/10.1111/jofi.13175",
+    "venue": "The Journal of Finance",
+    "year": 2022
+   },
+   {
+    "authors": "Mendoza, Yue",
+    "cited": 616,
+    "key": "https://openalex.org/W2113725466",
+    "title": "A General Equilibrium Model of Sovereign Default and Business Cycles",
+    "url": "https://doi.org/10.1093/qje/qjs009",
+    "venue": "The Quarterly Journal of Economics",
+    "year": 2012
+   },
+   {
+    "authors": "Pouzo, Presno",
+    "cited": 59,
+    "key": "https://openalex.org/W2954663021",
+    "title": "Sovereign Default Risk and Uncertainty Premia",
+    "url": "https://doi.org/10.1257/mac.20140337",
+    "venue": "American Economic Journal: Macroeconomics",
+    "year": 2016
+   },
+   {
+    "authors": "Niemann, Pichler",
+    "cited": 35,
+    "key": "https://openalex.org/W2791874201",
+    "title": "Optimal fiscal policy and sovereign debt crises",
+    "url": "https://doi.org/10.1016/j.red.2020.02.003",
+    "venue": "Review of Economic Dynamics",
+    "year": 2020
+   },
+   {
+    "authors": "Fuentes, Saravia",
+    "cited": 78,
+    "key": "https://openalex.org/W1991068397",
+    "title": "Sovereign defaulters: Do international capital markets punish them?",
+    "url": "https://doi.org/10.1016/j.jdeveco.2009.06.005",
+    "venue": "Journal of Development Economics",
+    "year": 2009
+   }
+  ],
+  "related_kind": "search",
+  "score": 3,
+  "scores": {
+   "External Debt": 3
+  },
+  "title": "A Demand-side Theory of Debt Intolerance",
+  "url": "https://www.nber.org/papers/w36194"
+ },
+ "w36200": {
+  "abstract": "We estimate a macroeconomic model of wealth dynamics – driven by stochastic earnings, differential savings, and capital income risk – without imposing any stationarity assumption. Taking the 1962 U.S. wealth distribution as the initial condition, we match the model’s transitional dynamics to the observed 1962-2022 path from the SCF+. The estimated model fits the sharp rise in top wealth shares in this period. It also implies that the observed wealth distribution is far from stationary: the rise in inequality since the 1980s is the early phase of a long transition. We also estimate a substantial racial asymmetry in the return-to-wealth process, beyond differences in earnings, driving the dynamics of the racial wealth gap, which also widens under current policy. Tax reforms deliver only modest dampening, and a one-off reparation transfer to Blacks narrows the gap only temporarily. Durably closing it requires equalizing returns, though at the cost of greater within-Black inequality.",
+  "added": "2026-12-29",
+  "authors": "Jess Benhabib, Alberto Bisin, Mi Luo",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-12-29",
+  "field": "Heterogeneous Agent Models",
+  "hits": {
+   "Heterogeneous Agent Models": [
+    "wealth distribution"
+   ]
+  },
+  "id": "w36200",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36200/w36200.pdf",
+  "related": [
+   {
+    "authors": "Carroll et al.",
+    "cited": 481,
+    "key": "https://openalex.org/W3121974814",
+    "title": "The distribution of wealth and the marginal propensity to consume",
+    "url": "https://doi.org/10.3982/qe694",
+    "venue": "Quantitative Economics",
+    "year": 2017
+   },
+   {
+    "authors": "Toda",
+    "cited": 51,
+    "key": "https://openalex.org/W2771043901",
+    "title": "Wealth distribution with random discount factors",
+    "url": "https://doi.org/10.1016/j.jmoneco.2018.09.006",
+    "venue": "Journal of Monetary Economics",
+    "year": 2018
+   },
+   {
+    "authors": "Roussanov",
+    "cited": 35,
+    "key": "https://openalex.org/W3125312818",
+    "title": "Composition of wealth, conditioning information, and the cross-section of stock returns",
+    "url": "https://doi.org/10.1016/j.jfineco.2013.10.010",
+    "venue": "Journal of Financial Economics",
+    "year": 2013
+   },
+   {
+    "authors": "Koop, Potter, Strachan",
+    "cited": 36,
+    "key": "https://openalex.org/W2021440234",
+    "title": "Re‐Examining the Consumption–Wealth Relationship: The Role of Model Uncertainty",
+    "url": "https://doi.org/10.1111/j.1538-4616.2008.00116.x",
+    "venue": "Journal of money, credit and banking",
+    "year": 2008
+   },
+   {
+    "authors": "Shiller, Fischer, Friedman",
+    "cited": 1977,
+    "key": "https://openalex.org/W1975140694",
+    "title": "Stock Prices and Social Dynamics",
+    "url": "https://doi.org/10.2307/2534436",
+    "venue": "Brookings Papers on Economic Activity",
+    "year": 1984
+   }
+  ],
+  "related_kind": "search",
+  "score": 1,
+  "scores": {
+   "Heterogeneous Agent Models": 1
+  },
+  "title": "Wealth Dynamics Without Stationarity: U.S. Inequality and the Racial Gap",
+  "url": "https://www.nber.org/papers/w36200"
+ },
+ "w36201": {
+  "abstract": "Performance targets can improve public-sector throughput while distorting less observable dimensions of quality. This paper studies this trade-off in China's civil and commercial judiciary, where the year-end case-closure rate creates incentives to resolve cases before December 31. Using online judicial foreclosure auctions, we examine how deadline pressure affects judicial timing, information disclosure, and market outcomes. Auction listings increase sharply in late December, consistent with evaluation-driven bunching. At the same cutoff, judges reduce disclosure of risk-related information such as occupancy, leases, and ownership certificate completeness while leaving standardized housing disclosures largely unchanged. This deterioration in risk-related information quality has real effects: post-auction default by winning bidders increases significantly, despite substantial deposit forfeiture. The patterns disappear in relisted auctions, where disclosure is mechanically carried over, and are weaker in courts facing less year-end pressure. The results show how measurable deadlines can undermine transparency and transaction reliability in markets.",
+  "added": "2026-12-29",
+  "authors": "Jane Yi Jiang, Ginger Zhe Jin, Qiyao Zhou",
+  "backfill": null,
+  "cited_refs": [],
+  "date": "2026-12-29",
+  "field": "Household Debt",
+  "hits": {
+   "Household Debt": [
+    "foreclosure"
+   ],
+   "Housing Market": [
+    "housing"
+   ]
+  },
+  "id": "w36201",
+  "pdf": "https://www.nber.org/system/files/working_papers/w36201/w36201.pdf",
+  "related": [
+   {
+    "authors": "Maxted, Laibson, Moll",
+    "cited": 75,
+    "key": "https://openalex.org/W4402431238",
+    "title": "Present Bias Amplifies the Household Balance-Sheet Channels of Macroeconomic Policy",
+    "url": "https://doi.org/10.1093/qje/qjae026",
+    "venue": "The Quarterly Journal of Economics",
+    "year": 2024
+   },
+   {
+    "authors": "Duso, Gugler, Yurtoğlu",
+    "cited": 210,
+    "key": "https://openalex.org/W3122336186",
+    "title": "How effective is European merger control?",
+    "url": "https://doi.org/10.1016/j.euroecorev.2011.04.003",
+    "venue": "European Economic Review",
+    "year": 2011
+   },
+   {
+    "authors": "Mian, Sufi, Trebbi",
+    "cited": 368,
+    "key": "https://openalex.org/W2527570328",
+    "title": "Foreclosures, House Prices, and the Real Economy",
+    "url": "https://doi.org/10.1111/jofi.12310",
+    "venue": "The Journal of Finance",
+    "year": 2015
+   },
+   {
+    "authors": "Foote, Gerardi, Willen",
+    "cited": 627,
+    "key": "https://openalex.org/W3125250209",
+    "title": "Negative equity and foreclosure: Theory and evidence",
+    "url": "https://doi.org/10.1016/j.jue.2008.07.006",
+    "venue": "Journal of Urban Economics",
+    "year": 2008
+   },
+   {
+    "authors": "Ordover, Saloner, Salop",
+    "cited": 749,
+    "key": "https://openalex.org/W1504454381",
+    "title": "Equilibrium Vertical Foreclosure",
+    "url": "https://openalex.org/W1504454381",
+    "venue": "American Economic Review",
+    "year": 1990
+   }
+  ],
+  "related_kind": "search",
+  "score": 4,
+  "scores": {
+   "Household Debt": 4,
+   "Housing Market": 1
+  },
+  "title": "When Speed Becomes a Target: Deadlines, Disclosure, and Outcomes in Judicial Foreclosure Auctions",
+  "url": "https://www.nber.org/papers/w36201"
  }
 }
